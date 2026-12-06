@@ -1,0 +1,6082 @@
+{
+  "etat_final": {
+    "temps": 3600,
+    "routes": [
+      {
+        "nom": "Route1",
+        "longueur": 1000,
+        "limite_vitesse": 60,
+        "vehicules": [
+          {
+            "identifiant": 9,
+            "type": "car",
+            "longueur": 5,
+            "position": 580.0,
+            "vitesse": 0.0,
+            "temps_trajet": 3600
+          }
+        ]
+      },
+      {
+        "nom": "Route2",
+        "longueur": 1500,
+        "limite_vitesse": 40,
+        "vehicules": [
+          {
+            "identifiant": 13,
+            "type": "car",
+            "longueur": 5,
+            "position": 980.0,
+            "vitesse": 0.0,
+            "temps_trajet": 3600
+          },
+          {
+            "identifiant": 30,
+            "type": "car",
+            "longueur": 5,
+            "position": 1000.0,
+            "vitesse": 0.0,
+            "temps_trajet": 3600
+          }
+        ]
+      },
+      {
+        "nom": "Route3",
+        "longueur": 800,
+        "limite_vitesse": 50,
+        "vehicules": [
+          {
+            "identifiant": 29,
+            "type": "truck",
+            "longueur": 5,
+            "position": 260.0,
+            "vitesse": 0.0,
+            "temps_trajet": 3600
+          }
+        ]
+      },
+      {
+        "nom": "Route4",
+        "longueur": 1200,
+        "limite_vitesse": 30,
+        "vehicules": []
+      },
+      {
+        "nom": "Route5",
+        "longueur": 3000,
+        "limite_vitesse": 70,
+        "vehicules": [
+          {
+            "identifiant": 22,
+            "type": "car",
+            "longueur": 5,
+            "position": 2700.0,
+            "vitesse": 0.0,
+            "temps_trajet": 3600
+          },
+          {
+            "identifiant": 23,
+            "type": "truck",
+            "longueur": 5,
+            "position": 2750.0,
+            "vitesse": 0.0,
+            "temps_trajet": 3600
+          }
+        ]
+      },
+      {
+        "nom": "Route6",
+        "longueur": 900,
+        "limite_vitesse": 45,
+        "vehicules": []
+      },
+      {
+        "nom": "Route7",
+        "longueur": 2000,
+        "limite_vitesse": 20,
+        "vehicules": []
+      },
+      {
+        "nom": "Route8",
+        "longueur": 500,
+        "limite_vitesse": 25,
+        "vehicules": []
+      }
+    ],
+    "vehicules_arrives": [
+      {
+        "identifiant": 1,
+        "temps_trajet": 60
+      },
+      {
+        "identifiant": 4,
+        "temps_trajet": 60
+      },
+      {
+        "identifiant": 18,
+        "temps_trajet": 60
+      },
+      {
+        "identifiant": 19,
+        "temps_trajet": 60
+      },
+      {
+        "identifiant": 24,
+        "temps_trajet": 60
+      },
+      {
+        "identifiant": 25,
+        "temps_trajet": 60
+      },
+      {
+        "identifiant": 6,
+        "temps_trajet": 120
+      },
+      {
+        "identifiant": 2,
+        "temps_trajet": 120
+      },
+      {
+        "identifiant": 3,
+        "temps_trajet": 120
+      },
+      {
+        "identifiant": 27,
+        "temps_trajet": 120
+      },
+      {
+        "identifiant": 20,
+        "temps_trajet": 120
+      },
+      {
+        "identifiant": 26,
+        "temps_trajet": 120
+      },
+      {
+        "identifiant": 14,
+        "temps_trajet": 180
+      },
+      {
+        "identifiant": 15,
+        "temps_trajet": 180
+      },
+      {
+        "identifiant": 7,
+        "temps_trajet": 240
+      },
+      {
+        "identifiant": 10,
+        "temps_trajet": 240
+      },
+      {
+        "identifiant": 21,
+        "temps_trajet": 240
+      },
+      {
+        "identifiant": 8,
+        "temps_trajet": 300
+      },
+      {
+        "identifiant": 5,
+        "temps_trajet": 300
+      },
+      {
+        "identifiant": 11,
+        "temps_trajet": 300
+      },
+      {
+        "identifiant": 28,
+        "temps_trajet": 300
+      },
+      {
+        "identifiant": 16,
+        "temps_trajet": 300
+      },
+      {
+        "identifiant": 12,
+        "temps_trajet": 420
+      },
+      {
+        "identifiant": 17,
+        "temps_trajet": 1020
+      }
+    ]
+  },
+  "statistiques": [
+    {
+      "vitesse_moyenne": 5.633333333333334,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route5",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 0.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.006,
+          "taux_occupation": 0.03,
+          "vitesse_moyenne": 6.833333333333333,
+          "ratio_congestion": 0.41,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.004666666666666667,
+          "taux_occupation": 0.023333333333333334,
+          "vitesse_moyenne": 3.5714285714285716,
+          "ratio_congestion": 0.32142857142857145,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.005,
+          "taux_occupation": 0.025,
+          "vitesse_moyenne": 5.75,
+          "ratio_congestion": 0.414,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0033333333333333335,
+          "taux_occupation": 0.016666666666666666,
+          "vitesse_moyenne": 4.75,
+          "ratio_congestion": 0.57,
+          "vehicules_bloques": 0,
+          "congestionnee": false
+        },
+        "Route5": {
+          "densite": 0.002,
+          "taux_occupation": 0.01,
+          "vitesse_moyenne": 6.666666666666667,
+          "ratio_congestion": 0.34285714285714286,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0033333333333333335,
+          "taux_occupation": 0.016666666666666666,
+          "vitesse_moyenne": 7.0,
+          "ratio_congestion": 0.56,
+          "vehicules_bloques": 0,
+          "congestionnee": false
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 13,
+        "2": 11,
+        "3": 13,
+        "4": 10,
+        "5": 9,
+        "6": 4,
+        "7": 0,
+        "8": 13
+      },
+      "tour": 0,
+      "temps": 0,
+      "temps_ecoule": 0,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 30,
+      "nombre_vehicules_arrives": 0
+    },
+    {
+      "vitesse_moyenne": 3.092460317460318,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 60.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.004,
+          "taux_occupation": 0.02,
+          "vitesse_moyenne": 2.166666666666667,
+          "ratio_congestion": 0.13,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.004666666666666667,
+          "taux_occupation": 0.023333333333333334,
+          "vitesse_moyenne": 2.7551020408163267,
+          "ratio_congestion": 0.24795918367346942,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.005,
+          "taux_occupation": 0.025,
+          "vitesse_moyenne": 4.6000000000000005,
+          "ratio_congestion": 0.33120000000000005,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0033333333333333335,
+          "taux_occupation": 0.016666666666666666,
+          "vitesse_moyenne": 4.75,
+          "ratio_congestion": 0.57,
+          "vehicules_bloques": 0,
+          "congestionnee": false
+        },
+        "Route5": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 1.4666666666666668,
+          "ratio_congestion": 0.07542857142857143,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0011111111111111111,
+          "taux_occupation": 0.005555555555555556,
+          "vitesse_moyenne": 3.0,
+          "ratio_congestion": 0.24,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 11,
+        "2": 11,
+        "3": 9,
+        "4": 8,
+        "5": 5,
+        "6": 4,
+        "7": 0,
+        "8": 11
+      },
+      "tour": 1,
+      "temps": 60,
+      "temps_ecoule": 60,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 24,
+      "nombre_vehicules_arrives": 6
+    },
+    {
+      "vitesse_moyenne": 2.153968253968254,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 108.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.003,
+          "taux_occupation": 0.015,
+          "vitesse_moyenne": 1.3333333333333333,
+          "ratio_congestion": 0.07999999999999999,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.004,
+          "taux_occupation": 0.02,
+          "vitesse_moyenne": 1.9285714285714288,
+          "ratio_congestion": 0.1735714285714286,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.0025,
+          "taux_occupation": 0.0125,
+          "vitesse_moyenne": 1.2000000000000002,
+          "ratio_congestion": 0.0864,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0033333333333333335,
+          "taux_occupation": 0.016666666666666666,
+          "vitesse_moyenne": 4.75,
+          "ratio_congestion": 0.57,
+          "vehicules_bloques": 0,
+          "congestionnee": false
+        },
+        "Route5": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.6,
+          "ratio_congestion": 0.030857142857142854,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 9,
+        "2": 8,
+        "3": 7,
+        "4": 7,
+        "5": 3,
+        "6": 2,
+        "7": 0,
+        "8": 9
+      },
+      "tour": 2,
+      "temps": 120,
+      "temps_ecoule": 120,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 18,
+      "nombre_vehicules_arrives": 12
+    },
+    {
+      "vitesse_moyenne": 1.4291666666666665,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 144.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.003,
+          "taux_occupation": 0.015,
+          "vitesse_moyenne": 1.2222222222222223,
+          "ratio_congestion": 0.07333333333333333,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.004,
+          "taux_occupation": 0.02,
+          "vitesse_moyenne": 1.8333333333333333,
+          "ratio_congestion": 0.165,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.0025,
+          "taux_occupation": 0.0125,
+          "vitesse_moyenne": 0.8999999999999999,
+          "ratio_congestion": 0.0648,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0016666666666666668,
+          "taux_occupation": 0.008333333333333333,
+          "vitesse_moyenne": 2.5,
+          "ratio_congestion": 0.3,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.4666666666666666,
+          "ratio_congestion": 0.023999999999999994,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 9,
+        "2": 8,
+        "3": 5,
+        "4": 5,
+        "5": 3,
+        "6": 2,
+        "7": 0,
+        "8": 9
+      },
+      "tour": 3,
+      "temps": 180,
+      "temps_ecoule": 180,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 16,
+      "nombre_vehicules_arrives": 14
+    },
+    {
+      "vitesse_moyenne": 1.2564102564102564,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 176.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.002,
+          "taux_occupation": 0.01,
+          "vitesse_moyenne": 0.7333333333333334,
+          "ratio_congestion": 0.044,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0033333333333333335,
+          "taux_occupation": 0.016666666666666666,
+          "vitesse_moyenne": 1.6133333333333333,
+          "ratio_congestion": 0.1452,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.0025,
+          "taux_occupation": 0.0125,
+          "vitesse_moyenne": 0.8999999999999999,
+          "ratio_congestion": 0.0648,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0016666666666666668,
+          "taux_occupation": 0.008333333333333333,
+          "vitesse_moyenne": 2.5,
+          "ratio_congestion": 0.3,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 7,
+        "2": 7,
+        "3": 4,
+        "4": 4,
+        "5": 2,
+        "6": 2,
+        "7": 0,
+        "8": 7
+      },
+      "tour": 4,
+      "temps": 240,
+      "temps_ecoule": 240,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 13,
+      "nombre_vehicules_arrives": 17
+    },
+    {
+      "vitesse_moyenne": 0.295,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 202.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.002,
+          "taux_occupation": 0.01,
+          "vitesse_moyenne": 0.4533333333333333,
+          "ratio_congestion": 0.040799999999999996,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 4,
+        "2": 4,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 5
+      },
+      "tour": 5,
+      "temps": 300,
+      "temps_ecoule": 300,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 8,
+      "nombre_vehicules_arrives": 22
+    },
+    {
+      "vitesse_moyenne": 0.24166666666666667,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 218.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.002,
+          "taux_occupation": 0.01,
+          "vitesse_moyenne": 0.3111111111111111,
+          "ratio_congestion": 0.028,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 4,
+        "2": 4,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 5
+      },
+      "tour": 6,
+      "temps": 360,
+      "temps_ecoule": 360,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 8,
+      "nombre_vehicules_arrives": 22
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 234.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 7,
+      "temps": 420,
+      "temps_ecoule": 420,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 248.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 8,
+      "temps": 480,
+      "temps_ecoule": 480,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 262.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 9,
+      "temps": 540,
+      "temps_ecoule": 540,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 276.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 10,
+      "temps": 600,
+      "temps_ecoule": 600,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 290.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 11,
+      "temps": 660,
+      "temps_ecoule": 660,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 304.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 12,
+      "temps": 720,
+      "temps_ecoule": 720,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 318.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 13,
+      "temps": 780,
+      "temps_ecoule": 780,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 332.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 14,
+      "temps": 840,
+      "temps_ecoule": 840,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 346.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 15,
+      "temps": 900,
+      "temps_ecoule": 900,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.14285714285714285,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 360.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0008333333333333334,
+          "taux_occupation": 0.004166666666666667,
+          "vitesse_moyenne": 1.0,
+          "ratio_congestion": 0.12,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 16,
+      "temps": 960,
+      "temps_ecoule": 960,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 7,
+      "nombre_vehicules_arrives": 23
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 374.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 17,
+      "temps": 1020,
+      "temps_ecoule": 1020,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 386.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 18,
+      "temps": 1080,
+      "temps_ecoule": 1080,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 398.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 19,
+      "temps": 1140,
+      "temps_ecoule": 1140,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 410.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 20,
+      "temps": 1200,
+      "temps_ecoule": 1200,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 422.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 21,
+      "temps": 1260,
+      "temps_ecoule": 1260,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 434.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 22,
+      "temps": 1320,
+      "temps_ecoule": 1320,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 446.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 23,
+      "temps": 1380,
+      "temps_ecoule": 1380,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 458.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 24,
+      "temps": 1440,
+      "temps_ecoule": 1440,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 470.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 25,
+      "temps": 1500,
+      "temps_ecoule": 1500,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 482.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 26,
+      "temps": 1560,
+      "temps_ecoule": 1560,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 494.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 27,
+      "temps": 1620,
+      "temps_ecoule": 1620,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 506.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 28,
+      "temps": 1680,
+      "temps_ecoule": 1680,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 518.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 29,
+      "temps": 1740,
+      "temps_ecoule": 1740,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 530.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 30,
+      "temps": 1800,
+      "temps_ecoule": 1800,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 542.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 31,
+      "temps": 1860,
+      "temps_ecoule": 1860,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 554.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 32,
+      "temps": 1920,
+      "temps_ecoule": 1920,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 566.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 33,
+      "temps": 1980,
+      "temps_ecoule": 1980,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 578.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 34,
+      "temps": 2040,
+      "temps_ecoule": 2040,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 590.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 35,
+      "temps": 2100,
+      "temps_ecoule": 2100,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 602.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 36,
+      "temps": 2160,
+      "temps_ecoule": 2160,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 614.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 37,
+      "temps": 2220,
+      "temps_ecoule": 2220,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 626.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 38,
+      "temps": 2280,
+      "temps_ecoule": 2280,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 638.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 39,
+      "temps": 2340,
+      "temps_ecoule": 2340,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 650.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 40,
+      "temps": 2400,
+      "temps_ecoule": 2400,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 662.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 41,
+      "temps": 2460,
+      "temps_ecoule": 2460,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 674.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 42,
+      "temps": 2520,
+      "temps_ecoule": 2520,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 686.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 43,
+      "temps": 2580,
+      "temps_ecoule": 2580,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 698.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 44,
+      "temps": 2640,
+      "temps_ecoule": 2640,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 710.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 45,
+      "temps": 2700,
+      "temps_ecoule": 2700,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 722.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 46,
+      "temps": 2760,
+      "temps_ecoule": 2760,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 734.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 47,
+      "temps": 2820,
+      "temps_ecoule": 2820,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 746.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 48,
+      "temps": 2880,
+      "temps_ecoule": 2880,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 758.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 49,
+      "temps": 2940,
+      "temps_ecoule": 2940,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 770.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 50,
+      "temps": 3000,
+      "temps_ecoule": 3000,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 782.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 51,
+      "temps": 3060,
+      "temps_ecoule": 3060,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 794.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 52,
+      "temps": 3120,
+      "temps_ecoule": 3120,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 806.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 53,
+      "temps": 3180,
+      "temps_ecoule": 3180,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 818.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 54,
+      "temps": 3240,
+      "temps_ecoule": 3240,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 830.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 55,
+      "temps": 3300,
+      "temps_ecoule": 3300,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 842.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 56,
+      "temps": 3360,
+      "temps_ecoule": 3360,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 854.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 57,
+      "temps": 3420,
+      "temps_ecoule": 3420,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 866.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 58,
+      "temps": 3480,
+      "temps_ecoule": 3480,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 878.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 59,
+      "temps": 3540,
+      "temps_ecoule": 3540,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    },
+    {
+      "vitesse_moyenne": 0.0,
+      "zones_congestionnees": [
+        "Route1",
+        "Route2",
+        "Route3",
+        "Route4",
+        "Route5",
+        "Route6",
+        "Route7",
+        "Route8"
+      ],
+      "temps_moyen_trajet": 890.0,
+      "indicateurs_routes": {
+        "Route1": {
+          "densite": 0.001,
+          "taux_occupation": 0.005,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route2": {
+          "densite": 0.0013333333333333333,
+          "taux_occupation": 0.006666666666666667,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route3": {
+          "densite": 0.00125,
+          "taux_occupation": 0.00625,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 1,
+          "congestionnee": true
+        },
+        "Route4": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route5": {
+          "densite": 0.0006666666666666666,
+          "taux_occupation": 0.0033333333333333335,
+          "vitesse_moyenne": 0.0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 2,
+          "congestionnee": true
+        },
+        "Route6": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route7": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        },
+        "Route8": {
+          "densite": 0.0,
+          "taux_occupation": 0.0,
+          "vitesse_moyenne": 0,
+          "ratio_congestion": 0.0,
+          "vehicules_bloques": 0,
+          "congestionnee": true
+        }
+      },
+      "charge_intersections": {
+        "1": 3,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "7": 0,
+        "8": 4
+      },
+      "tour": 60,
+      "temps": 3600,
+      "temps_ecoule": 3600,
+      "nombre_vehicules": 30,
+      "nombre_vehicules_actifs": 6,
+      "nombre_vehicules_arrives": 24
+    }
+  ],
+  "resume": {
+    "duree_totale": 3600,
+    "vitesse_moyenne_finale": 0.0,
+    "temps_moyen_trajet_final": 890.0,
+    "vehicules_arrives": 24,
+    "vehicules_actifs": 6,
+    "zones_congestionnees_finales": [
+      "Route1",
+      "Route2",
+      "Route3",
+      "Route4",
+      "Route5",
+      "Route6",
+      "Route7",
+      "Route8"
+    ],
+    "unites": {
+      "temps": "secondes",
+      "distance": "mètres",
+      "vitesse": "m/s",
+      "limite_vitesse": "km/h"
+    }
+  }
+}

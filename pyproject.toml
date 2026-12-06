@@ -1,0 +1,74 @@
+[project]
+name = "traffic-simulator-eya"
+version = "1.0.1"
+description = "Simulateur modulaire de trafic routier"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Eya Haddad" }]
+keywords = ["simulation", "trafic", "routier", "orienté objet"]
+
+dependencies = [
+    "pytest>=9.1.1",
+    "pytest-cov>=4",
+    "matplotlib>=3.7",
+    "numpy>=2.0",
+    "numba>=0.68.1",
+    "llvmlite>=0.50.0",
+]
+
+[dependency-groups]
+dev = [
+    "Cython>=3.0",
+    "ruff>=0.6",
+    "setuptools>=75",
+    "sphinx>=7",
+    "sphinx-rtd-theme",
+]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# --- Configuration de Ruff (visibilité et qualité du code) ---
+[tool.ruff]
+# Longueur de ligne conforme à PEP 8
+line-length = 88
+# Cible Python
+target-version = "py39"
+# Dossier source à analyser
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+# Sélection des règles pour PEP 8 et bonnes pratiques
+select = [
+    "E",   # pycodestyle (erreurs PEP 8)
+    "W",   # pycodestyle (avertissements PEP 8)
+    "F",   # Pyflakes (erreurs logiques)
+    "I",   # isort (tri des imports)
+    "N",   # pep8-naming (conventions de nommage)
+    "UP",  # pyupgrade (syntaxe moderne)
+    "B",   # flake8-bugbear (pièges courants)
+]
+# Règles à ignorer (ex: conflit avec le formateur)
+ignore = ["E501"] # Line too long, géré par le formateur
+
+[tool.ruff.lint.isort]
+# Pour une cohérence avec la structure src/
+known-first-party = ["simulateur"]
+
+[tool.ruff.format]
+# Formatage automatique (remplace Black)
+quote-style = "double"
+indent-style = "space"
+
+[project.scripts]
+simulateur-trafic = "main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"
